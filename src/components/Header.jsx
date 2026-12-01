@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Menu, X, FileText, Sun, Moon } from 'lucide-react';
+import { Menu, X, Sun, Moon } from 'lucide-react';
 import { useTheme } from '../hooks/useTheme';
 
 const navLinks = [
@@ -54,15 +54,6 @@ export default function Header() {
           >
             {dark ? <Sun size={16} /> : <Moon size={16} />}
           </button>
-
-          <a
-            href="/Resume.pdf"
-            download="Aashutosh_Kumar_Singh_Resume.pdf"
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium text-accent border border-accent/30 hover:bg-accent-subtle transition-colors btn-hover"
-          >
-            <FileText size={14} />
-            Resume
-          </a>
         </nav>
 
         {/* Mobile right */}
@@ -104,14 +95,6 @@ export default function Header() {
               {link.label}
             </NavLink>
           ))}
-          <a
-            href="/Resume.pdf"
-            download="Aashutosh_Kumar_Singh_Resume.pdf"
-            className="flex items-center gap-1.5 px-3 py-2.5 rounded-lg text-sm font-medium text-accent hover:bg-accent-subtle transition-colors"
-          >
-            <FileText size={14} />
-            Resume
-          </a>
         </div>
       )}
     </header>

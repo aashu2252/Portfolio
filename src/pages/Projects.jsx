@@ -1,20 +1,7 @@
 import { ExternalLink } from 'lucide-react';
 import { Reveal } from '../components/Reveal';
 
-const freelanceProjects = [
-  {
-    title: 'Alacrity Enterprises',
-    badge: 'Client Work',
-    description: 'Built and deployed a React + Vite B2B catalog application featuring categorized industrial product listings, serverless quote and customer review forms via Netlify Forms, and Schema.org JSON-LD SEO markup.',
-    problem: 'An Indore-based industrial wholesaler and exporter needed a fast B2B web presence to organize multi-brand supplies (industrial tapes, electrical hardware, fasteners, auto parts) and capture bulk inquiries.',
-    tech: ['React', 'Vite', 'Tailwind CSS', 'Netlify Forms', 'Schema.org'],
-    github: null,
-    demo: 'https://alacrityenterprises.com',
-    highlight: 'Live production B2B site with bulk inquiry & review capture and structured SEO.',
-  },
-];
-
-const engineeringProjects = [
+const projects = [
   {
     title: 'Hostfluencer',
     badge: 'Internship',
@@ -152,39 +139,21 @@ export default function Projects() {
   return (
     <div className="max-w-5xl mx-auto px-6 py-16 md:py-20 page-enter">
       <Reveal>
-        <div className="mb-12">
+        <div className="mb-10">
           <h1 className="text-3xl font-heading font-bold mb-3">Projects</h1>
           <p className="text-text-secondary max-w-xl">
-            Client work delivered as a solo freelancer alongside internship, full-stack,
-            and hackathon engineering projects.
+            Full-stack, mobile, and hackathon engineering projects I&apos;ve built — focusing
+            on clean architecture and real-world utility.
           </p>
         </div>
       </Reveal>
 
-      {/* Freelance Projects */}
-      <Reveal>
-        <h2 className="text-lg font-heading font-semibold mb-4 text-text-secondary">
-          Freelance work
-        </h2>
-      </Reveal>
-      <div className="grid grid-cols-1 gap-5 mb-12">
-        {freelanceProjects.map((project, i) => (
-          <ProjectCard key={project.title} project={project} index={i} />
-        ))}
-      </div>
-
-      {/* Internship & Engineering Projects */}
-      <Reveal>
-        <h2 className="text-lg font-heading font-semibold mb-4 text-text-secondary">
-          Internship &amp; engineering projects
-        </h2>
-      </Reveal>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        {engineeringProjects.map((project, i) => (
+        {projects.map((project, i) => (
           <ProjectCard
             key={project.title}
             project={project}
-            index={i + 1}
+            index={i}
           />
         ))}
       </div>

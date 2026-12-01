@@ -42,7 +42,7 @@ export default function Home() {
               </div>
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border text-text-primary text-sm font-medium">
                 <span className="w-2 h-2 rounded-full bg-green-500 status-dot" />
-                <span>Freelance Full-Stack Developer</span>
+                <span>Available for Freelance</span>
               </div>
             </div>
 
@@ -55,7 +55,7 @@ export default function Home() {
             <p className="text-lg text-text-secondary leading-relaxed max-w-xl">
               Third-year CS student from Indore, India. Previously a Software Development Intern at
               {' '}<span className="text-text-primary font-medium">Indori Coders</span> (building the Hostfluencer mobile app),
-              now delivering client products as a solo freelancer. I design and build web and mobile
+              and open to freelance work and engineering roles. I design and build web and mobile
               applications — from database to pixel.
             </p>
 
@@ -134,7 +134,7 @@ export default function Home() {
             <Reveal delay={160}>
               <p className="text-text-secondary leading-relaxed">
                 Outside of code, I've competed in 5 hackathons (2nd rank at OpenClaw, 2× finalist, SIH 2026),
-                work with clients as a solo freelancer, and am constantly learning — currently diving
+                take on freelance development work, and am constantly learning — currently diving
                 deep into TypeScript, React Native, and system design.
               </p>
             </Reveal>
